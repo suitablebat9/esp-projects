@@ -1,0 +1,17 @@
+# Local settings, credentials and generated files
+.DS_Store
+build/
+.pio/
+.vscode/
+.env
+.env.*
+secrets.h
+secrets.hpp
+arduino_secrets.h
+config.local.h
+*.pem
+*.key
+*.elf
+*.hex
+*.bin
+*.uf2
