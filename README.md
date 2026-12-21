@@ -41,6 +41,9 @@ These are snapshots from independent projects. Library compatibility, compiling 
 - [Trigger Camera](ESP32/Trigger_Camera/)
 - [XIAO INA226 Battery Monitor Examples](ESP32/XIAO-INA226-Battery-Monitor-Examples/)
 
+- [Back Bike Light](ESP32/Back_Bike_Light/)
+- [Drone PCB Main 2](ESP32/Drone_PCB_Main_2/)
+
 ## ESP8266
 
 - [Control IFTTT With ESP8266](ESP8266/Control_IFTTT_With_ESP8266/)
@@ -48,6 +51,10 @@ These are snapshots from independent projects. Library compatibility, compiling 
 - [Email When GPIO Touched](ESP8266/ESP8266-Email-When-GPIO-Touched/)
 - [Email When GPIO Touched Not Touched](ESP8266/ESP8266-Email-When-GPIO-Touched-Not-Touched/)
 - [ESP8266 LED Webinterface](ESP8266/ESP8266_LED_Webinterface/)
+
+## Prototypes
+
+- [Vehicle-control prototype notes](Prototypes/) (documentation only).
 
 ## Related tutorial
 
